@@ -17,7 +17,7 @@ window.TALK = {
   subtitle: "The Leap into Micro-Structures and Tracing Human–AI Fabrication",
   authors: "Semir Poturak, Jelena Mitrović, Bojan Končarević, Matija Vračarić, Tara Stojiljković",
   spine: "AI assumes. The printer refutes. The photograph testifies. The program remembers.",
-  status: "DRAFT v2.5 · 04.12.2026 · local"
+  status: "DRAFT v2.7 · 04.12.2026 · local"
 };
 window.SPEAKERS = {
   jelena: { name: "Jelena Mitrović", part: "I", chapter: "Thread", role: "Where the assumption comes from", color: "#e0a458", from: 0 },
@@ -26,12 +26,13 @@ window.SPEAKERS = {
 };
 window.SLIDES = [
   // ------------------------------------------------------------ JELENA 0:00-5:00
-  { speaker: "jelena", space: "pavilion", sec: 45, img: ["yarn_drum", "ruza_print_side"], layout: "row", cover: true, when: "Unfolding Materiality · Apr 2026 → WEFT · Nov 2026",
+  { speaker: "jelena", space: "pavilion", sec: 45, img: ["yarn_drum", "ring_june", "ruza_print_side"], layout: "row", cover: true, when: "Unfolding Materiality · Apr 2026 → WEFT · Nov 2026",
     title: "Unfolding Materiality → WEFT",
     on: "From Unfolding Materiality at BINA Cabin to WEFT: one continuous thread — from hand-wound wool to 3D-printed filament.",
     say: ["Greeting, title, the five authors.",
           "Printable Intelligence began in a public workshop and exhibition — Unfolding Materiality at BINA Cabin — and evolved into WEFT, a compiler for single-thread 3D printing.",
-          "Two images frame the entire talk: hand-wound wool in a drum (April 2026) and a single continuous 3D-printed thread seven months later (November 2026)."] },
+          "Three images frame the entire talk: hand-wound wool in a drum (April 2026), one line modelled by hand and printed (June 2026), and a single continuous thread written by a program (November 2026)."],
+    open: ["The middle picture (ring, 9 June) was added on Semir’s request on 04.12 – Jelena to confirm it on her cover, and the changed third sentence."] },
   { speaker: "jelena", space: "pavilion", sec: 60, img: ["cabin", "poster", "cabin_inside", "loom_knots", "exhibition"], when: "28 April – 4 May 2026 · BINA Cabin, Belgrade",
     title: "Unfolding Materiality · BINA Cabin",
     on: "A six-day workshop and exhibition in a student-built pavilion.\nVenice wool rewound into balls: thread → structure → form → space.",
@@ -68,12 +69,20 @@ window.SLIDES = [
   // ------------------------------------------------------------ SEMIR 5:00-10:00
   // Frame (v2.3): one program in four states - hand, direct line, static studio, a Gate that learns.
   // Frame (v2.4): everything is code - AI as a programmer whose code is G-code and runs in matter; a fall is a failed test.
-  { speaker: "semir", space: "bed", sec: 30, img: ["hand_ring", "hand_rosette", "hand_stack"], when: "9 June 2026",
-    title: "The hand shows the path",
-    on: "AI drew shapes. The hand showed a path.\nAnd a path is a program.",
-    say: ["9 June: prints drawn by hand as one line – flat on the bed, spatial when lifted.",
-          "The model can draw a form, but a printer needs a route – and a route, written down, is code.",
-          "From here on this is the story of one program, and of how it learned."] },
+  // Frame (v2.6): the hand experiments come first - Semir's idea of building with one line, tried by hand before WEFT existed.
+  { speaker: "semir", space: "bed", sec: 40, img: ["hand_printer", "hand_whole", "hand_rosette", "hand_stack"], layout: "row",
+    when: "9 June 2026 · eight weeks before the first WEFT code",
+    title: "First, by hand",
+    on: "The idea, first tried by hand: one line, layer crossing layer.\nAI drew shapes. The hand showed a path. And a path is a program.",
+    say: ["This is the idea I started from, before there was any WEFT: build with one continuous line.",
+          "9 June, one printer, one day. I modelled each path by hand, layer crossing layer – no program, no Gate; I was the one checking what stands.",
+          "A printer needs a route, and a route written down is code. Eight weeks later the first WEFT code repeated what the hand had found.",
+          "This is the story of that program, and of how it learned."],
+    open: ["Photographs: Semir’s phone, 9 June 2026, 11:54 – 14:19 (camera EXIF, no location). The process folder holds 15 frames of that day and a clip of 13 June; four are shown.",
+           "‘Modelled by hand’ (Blender, in Semir’s account of 6 September) and ‘one line’ are his statement: no .blend, STL or G-code has been paired with these prints. The first frame shows a Bambu Lab print head; model and filament are not recorded.",
+           "That these prints led to the WEFT code is Semir’s statement as author. The project chronology lists June only as prehistory; the first WEFT code is dated 5 – 6 August.",
+           "Say ‘before WEFT’, not ‘before any code’: AI-built geometry apps were already in use in May and June.",
+           "It is not established that the rosette is the flat ring lifted – confirm before calling them the same piece."] },
   { speaker: "semir", space: "bed", sec: 45, img: ["direct_prompt", "direct_hello", "direct_print"], layout: "row", when: "Night of 12 – 13 August 2026 · Ender-3 V4",
     title: "The direct line",
     on: "At work, AI is first of all a programmer. A printer runs code too.\nOne sentence typed. The printer starts.",
@@ -108,7 +117,7 @@ window.SLIDES = [
           "Every programmer knows this moment: the code is valid and it still fails. Here the computer is gravity and the error message is a photograph – read by a person and an AI together.",
           "The failure is not deleted. It becomes a test that stays: a check every later model must pass."],
     open: ["Wording of assumption and fall to be matched to the V25 text."] },
-  { speaker: "semir", space: "bed", sec: 30, img: ["limit_caliper", "mera", "limit16"], when: "3 – 4 September 2026",
+  { speaker: "semir", space: "bed", sec: 25, img: ["limit_caliper", "mera", "limit16"], when: "3 – 4 September 2026",
     title: "Fall 2 – MERA",
     on: "",
     loop: { assume: "If the geometry is valid, the print is valid.",
@@ -117,7 +126,7 @@ window.SLIDES = [
     say: ["A measured specimen instead of an opinion.",
           "The limit is written into the program as a number, with the machine it was measured on."],
     open: ["Pick the exact MERA / LIMIT16 figure to quote."] },
-  { speaker: "semir", space: "bed", sec: 35, img: ["krak_a2l", "krak_ender", "krak_a2l_2"], when: "25 September 2026",
+  { speaker: "semir", space: "bed", sec: 30, img: ["krak_a2l", "krak_ender", "krak_a2l_2"], when: "25 September 2026",
     title: "Fall 3 – KRAK",
     on: "",
     loop: { assume: "The Gate said PASS.",
@@ -224,8 +233,11 @@ window.CAPTIONS = {
   white_prints_2: ["Cellular lattice series", "02.05.2026"],
   screen_lattice: ["Lattice and slicer on screen", "01.05.2026"],
   hand_ring:      ["One line drawn by hand – ring", "09.06.2026"],
-  hand_rosette:   ["One continuous path – rosette", "09.06.2026"],
-  hand_stack:     ["The flat line lifted into space", "09.06.2026"],
+  ring_june:      ["One line, modelled by hand", "09.06.2026"],
+  hand_printer:   ["On the printer – one line, layer over layer", "09.06.2026 · 11:54"],
+  hand_whole:     ["The whole ring, flat on the bed", "09.06.2026 · 12:17"],
+  hand_rosette:   ["A spatial piece, off the bed", "09.06.2026 · 12:57"],
+  hand_stack:     ["A corner woven by crossing layers", "09.06.2026 · 14:19"],
   first_weft:     ["First physical WEFT print – Route A pilot", "13.08.2026"],
   lambda_dome:    ["Woven dome D4, single thread", "28.08.2026"],
   lambda_hand:    ["D4 in the hand – the wall is one line", "30.08.2026"],
