@@ -300,6 +300,12 @@ body.focusing #stage,body.overview #stage{opacity:0}
 #vbox.pic video{display:none}
 #acts{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;pointer-events:auto}
 #acts:empty{display:none}
+#qr{margin-top:26px;display:flex;align-items:center;gap:18px;pointer-events:auto;text-decoration:none;color:inherit;align-self:flex-start}
+#qr:empty{display:none}
+#qr img{display:block;width:clamp(132px,12.5vw,230px);height:auto;border-radius:4px;background:#fff;image-rendering:pixelated}
+#qr span{font:600 12.5px/1.5 var(--mono);letter-spacing:.06em}
+#qr span small{display:block;font:inherit;font-weight:400;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.62;margin-bottom:5px}
+@media (max-width:700px){#qr{margin-top:12px;gap:12px}#qr img{width:108px}#qr span{font-size:11px}}
 #acts a,#acts button{font:600 11.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;cursor:pointer;
   color:var(--hud-ink);background:transparent;border:1px solid var(--sp);border-radius:999px;padding:11px 16px;transition:background .2s,color .2s}
 #acts a:first-child,#acts button:first-child{background:var(--sp);color:#0a0e12}
@@ -498,6 +504,7 @@ body.overview .chip{pointer-events:auto}
   <div id="loop"></div>
   <div id="pair"></div>
   <div id="acts"></div>
+  <a id="qr" target="_blank" rel="noopener"></a>
   <div id="sauth"></div>
 </div>
 <div id="vbox"><video controls playsinline muted preload="none"></video><img alt=""><button id="vClose" title="Close (Esc)">✕</button></div>
@@ -1167,6 +1174,10 @@ function show(i,instant){
       var fc=document.createElement('figcaption');fc.textContent=cp[0];
       if(cp[1]){var fs=document.createElement('small');fs.textContent=cp[1];fc.appendChild(fs);}
       f.appendChild(fc);f.onclick=function(e){e.stopPropagation();openPic(k);};PR.appendChild(f);});
+    var Q=$('qr');Q.innerHTML='';Q.removeAttribute('href');
+    if(s.qr){Q.href=s.qr.url;var qi=document.createElement('img');qi.src='img/'+s.qr.img;qi.alt='QR code: '+s.qr.url;Q.appendChild(qi);
+      var qs=document.createElement('span');if(s.qr.note){var qn=document.createElement('small');qn.textContent=s.qr.note;qs.appendChild(qn);}
+      qs.appendChild(document.createTextNode(s.qr.label));Q.appendChild(qs);Q.onclick=function(e){e.stopPropagation();};}
     var A=$('acts');A.innerHTML='';
     if(s.video){var vb=document.createElement('button');vb.textContent='▶ '+(s.video.label||'Play');
       var vk=document.createElement('kbd');vk.textContent='V';vb.appendChild(vk);
