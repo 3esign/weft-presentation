@@ -17,7 +17,7 @@ window.TALK = {
   subtitle: "The Leap into Micro-Structures and Tracing Human–AI Fabrication",
   authors: "Semir Poturak, Jelena Mitrović, Bojan Končarević, Matija Vračarić, Tara Stojiljković",
   spine: "AI assumes. The printer refutes. The photograph testifies. The program remembers.",
-  status: "DRAFT v2.4 · 04.12.2026 · local"
+  status: "DRAFT v2.5 · 04.12.2026 · local"
 };
 window.SPEAKERS = {
   jelena: { name: "Jelena Mitrović", part: "I", chapter: "Thread", role: "Where the assumption comes from", color: "#e0a458", from: 0 },
@@ -150,41 +150,50 @@ window.SLIDES = [
            "‘Superintelligence’ stays a question to the room, not a description of the models used."] },
 
   // ------------------------------------------------------------ BOJAN 10:00-15:00
+  // v2.5: on-slide text = Bojan's notes of 03.12; spoken text and drawings = his MATERIAL BECOMING PDF of 25.11.
   { speaker: "bojan", space: "ring", sec: 75, img: ["mb_tlocrt"], when: "MATERIAL BECOMING · 01–02",
+    pair: ["mb_d01_matter", "mb_d02_material"],
     title: "Matter → Material",
     on: "Matter carries properties.\nMaterial is matter organised – infused by G-code.\nThe Pattern is the Logic of the material.",
-    say: ["Sections 01 and 02 of MATERIAL BECOMING.",
-          "The picture: the same woven wall as PLA and as concrete – one wall, two matters, single form."],
-    open: ["Slide text is Bojan’s (03.12). His bracket ‘[infused by g-code]’ is set as a dash – confirm the wording.",
+    say: ["Opening line (Bojan): Material organisation, architectural boundary and machine intelligence are coupled in a computational negotiation.",
+          "01 Matter (Bojan): Architecture often treats matter as a resource to be shaped. MATERIAL BECOMING begins with matter as a mass whose characteristics – density, strength, thermal response and rheology – carry values that condition its possible transformations. Matter is not a blank input: its properties establish a process envelope.",
+          "02 Material (Bojan): Material is matter organised in two and three dimensions: orientation, spacing, density, topology, voids and layers. Pattern is shaped by visible and invisible context – programme, climate, use, forces and social relations – and can also affect how those conditions are experienced. Pattern is not decoration; it is material logic.",
+          "The pictures: his two drawings (01, 02) under the text; right, the same woven wall as PLA and as concrete – one wall, two matters, single form."],
+    open: ["Slide text: Bojan, 03.12. Spoken text and the two drawings: his PDF of 25.11. His bracket ‘[infused by g-code]’ is set as a dash.",
            "The plan drawing is still a placeholder (Bojan’s own caption says so).",
-           "Bojan’s text is 2 minutes; about 370 words are missing to reach 5."] },
-  { speaker: "bojan", space: "ring", sec: 70, img: ["mb_spirala"], when: "MATERIAL BECOMING · 03",
+           "Bojan’s spoken text is about 2:10 at 130 words/min for a 5-minute part; the pictures and the loop carry the rest, or he extends it."] },
+  { speaker: "bojan", space: "ring", sec: 70, img: ["mb_spirala", "wall_concrete", "wall_pla"], layout: "row", when: "MATERIAL BECOMING · 03",
+    pair: ["mb_d03_form"],
     title: "Form",
     on: "Form is a goal and a negotiation with certain circumstances.\nTwo matters, Single Form = Two Patterns, Single logic.",
-    say: ["Section 03: boundary and topology.",
-          "The word ‘negotiation’ is the third time the audience hears it – Jelena named it, the Gate enforced it.",
-          "One spiral wall, drawn twice: a dense pattern for PLA, an open one for concrete. The next slide shows both on the bed."],
-    open: ["Slide text is Bojan’s (03.12).",
-           "The drawing is the design sheet; the spiral is now on the bed in both patterns (photographs 27.11, next slide)."] },
+    say: ["03 Form (Bojan): Form is the boundary and spatial topology through which material is distributed: extent, openings, thickness, connections and relations. It is not simply a container prescribed in advance. Pattern and production capacities can propose changes, while architectural intention and fixed requirements determine what may be negotiated.",
+          "On his sheet: fixed requirements · tolerances · emergent effects. Material disposition and form can co-evolve.",
+          "The pictures: one spiral wall – the design sheet, then the same form on the bed in the pattern for concrete and in the pattern for PLA.",
+          "The word ‘negotiation’ is the third time the audience hears it – Jelena named it, the Gate enforced it."],
+    open: ["Slide text: Bojan, 03.12. Spoken text and the drawing under the text: his PDF of 25.11.",
+           "Photographs (Bojan, 27.11) stand next to the design sheet here and return small on the next slide, where he asked for them."] },
   { speaker: "bojan", space: "ring", sec: 80, img: [], diagram: true, when: "MATERIAL BECOMING · 04",
     pair: ["wall_concrete", "wall_pla"],
     title: "Machine intelligence",
     on: "G-code alone is not intelligent.\nThe Loop is.\n\nMaterial and Form are Trajectories of the Loop.",
-    say: ["Section 04 and its diagram, with the WEFT words on the arrows:",
-          "VALIDATE = the Gate · MEASURE = the photograph · REVISE = the new rule.",
-          "The two photographs: one spiral wall on the bed, in the pattern for concrete and in the pattern for PLA.",
-          "The printer takes part in design; intelligence is the loop that survives a fall."],
-    open: ["Slide text and both photographs are Bojan’s (03.12); the print head stays in the frame, click shows the whole picture.",
-           "Captions ‘pattern for concrete / for PLA’ follow the file names and the design sheet (ZID 02 ‘beton’, ZID 01 PLA) – Bojan to confirm, with printer and filament.",
+    say: ["04 Machine intelligence (Bojan): The printer is not merely the instrument that produces a model after design. Its production intelligence – nozzle geometry, movement, deposition, limits, sequence and process logic – must be embedded in the design path, then expressed through the printing toolpath.",
+          "G-code itself is not independently intelligent: intelligence emerges from a system coupling architectural requirements, matter profiles, pattern grammar, machine-specific compilation and feedback. This creates a more sincere relation between machine capacities and the programmatic, social and cultural meanings carried by printed form.",
+          "His loop: GENERATE → VALIDATE → PRINT → MEASURE → REVISE. In WEFT words: VALIDATE = the Gate · MEASURE = the photograph · REVISE = the new rule.",
+          "On his diagram: fabrication is not after design – machine logic is embedded in the design and material disposition."],
+    open: ["Slide text and both photographs: Bojan, 03.12; the print head stays in the frame, click shows the whole picture. Spoken text: his PDF of 25.11.",
+           "Captions ‘pattern for concrete / for PLA’ confirmed (Semir, 04.12). Printer and filament are not written under the pictures.",
            "‘Machine Intelligence’ may be heard as AI. One sentence to separate them."] },
-  { speaker: "bojan", space: "ring", sec: 75, img: ["ruza_print_top", "yarn_drum"], draft: true, when: "MATERIAL BECOMING · 05",
+  { speaker: "bojan", space: "ring", sec: 75, img: ["ruza_print_top", "yarn_drum"], when: "MATERIAL BECOMING · 05",
     title: "Pragmatic material becoming",
-    on: "Design what is needed. Print what stands.\nWho is the author: human, AI, machine or material?",
-    say: ["Section 05: New European Bauhaus – without surplus, as a goal, not a measured result.",
-          "Close on an object, not on references: the ball of yarn and the latest thread.",
-          "Thanks; questions to all three."],
-    open: ["Who closes and who takes questions is not decided.",
-           "References: McMeel 2017 not confirmed."] }
+    on: "Purpose · Resource · Energy · Form.\nDesign for what is needed – not surplus.",
+    say: ["05 Pragmatic material becoming (Bojan): Material becoming also carries purpose into the future material and form, with the matter from which they originate. It follows a pragmatic use of material and energy, aligned with New European Bauhaus principles.",
+          "The aim is not to print more material into a finished artefact, but to organise what is needed – without material surplus – while treating process intelligence, resource use and architectural meaning as inseparable design questions.",
+          "On his sheet: NEB – sustainability · inclusion · beauty.",
+          "Close on an object, not on references: the ball of yarn and the latest thread. Thanks; questions to all three."],
+    open: ["Slide and spoken text are Bojan’s own from the PDF of 25.11 – he sent nothing new for this section on 03.12. The two pictures are our choice, not his.",
+           "‘Without surplus’ is a goal: no material or energy was measured.",
+           "His references: Ingold 2007 (Materials Against Materiality) and 2012 (Toward an Ecology of Materials); Deleuze & Guattari, A Thousand Plateaus; Gramazio & Kohler 2008; Beorkrem 2017; McMeel 2017 (not confirmed). His own note: verify the details before formal submission.",
+           "Who closes and who takes questions is not decided."] }
 ];
 
 // One line and a date under every picture. Names follow the specimen folders; confirm before the talk.
@@ -257,5 +266,8 @@ window.CAPTIONS = {
   mb_tlocrt:      ["One wall, two matters, single form – plan (placeholder)", "MATERIAL BECOMING"],
   mb_spirala:     ["Woven spiral wall – design sheet, two patterns", "MATERIAL BECOMING"],
   wall_concrete:  ["Spiral wall – pattern for concrete", "27.11.2026 · on the bed"],
-  wall_pla:       ["Spiral wall – pattern for PLA", "27.11.2026 · on the bed"]
+  wall_pla:       ["Spiral wall – pattern for PLA", "27.11.2026 · on the bed"],
+  mb_d01_matter:  ["01 Matter – drawing", "B. Končarević · 25.11.2026"],
+  mb_d02_material:["02 Material – drawing", "B. Končarević · 25.11.2026"],
+  mb_d03_form:    ["03 Form – drawing", "B. Končarević · 25.11.2026"]
 };
