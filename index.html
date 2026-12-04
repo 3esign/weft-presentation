@@ -923,7 +923,7 @@ function hang(room,keys,space,layout){
     var rt=rw.reduce(function(a,b){return a+b;},0)+gap*(n-1), rf=Math.min(1,17.2/rt), rx=-rt*rf/2;
     items=keys.map(function(k,q){
       var it={k:k,w:rw[q]*rf,h:rhh*rf,hero:true,cx:rx+rw[q]*rf/2,cy:Y0+capH+rhh/2};
-      rx+=rw[q]*rf+gap;return it;});
+      rx+=(rw[q]+gap)*rf;return it;});
     total=rt*rf;grid=false;cols=0;
   }
   room.box={w:total,h:H};
